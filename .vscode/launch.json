@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Governable Agents API",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "governable_agents.main:app"
+       
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}
